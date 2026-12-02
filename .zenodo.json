@@ -1,0 +1,25 @@
+{
+  "title": "The modeling conjecture for quantum permutation groups",
+  "description": "<p>Preprint (6 pages, PDF and LaTeX source).</p><p>We prove the inner faithfulness conjecture for the universal flat matrix model of the quantum permutation group S<sub>N</sub><sup>+</sup>, in the remaining cases N = 6, 7, 8, 9. A single flat representation suffices for inner faithfulness for every N other than 4, and 2 suffice at N = 4. The proof uses a completion method for matrix models based on the integral Birkhoff theorem, a classical result of Dekker on free products of cyclic groups, and the topological generation theorem of Brannan, Chirvasitu and Freslon.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "GPT 6.2"
+    }
+  ],
+  "keywords": [
+    "quantum permutation groups",
+    "flat matrix models",
+    "inner faithfulness",
+    "Hopf images",
+    "topological generation",
+    "group duals",
+    "compact quantum groups"
+  ]
+}
